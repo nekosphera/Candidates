@@ -20,9 +20,9 @@ edintVersions:
     version: 0.1.0
   alignedWith:
     iri: https://edint.es/def/aparcamiento
-    version: 0.2.1
+    version: 0.2.2
   note: This candidate was translated from EDINT 0.1.0 (http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/aparcamiento).
-    The current EDINT release (0.2.1) publishes its classes under https://edint.es/def/aparcamiento#, which is the
+    The current EDINT release (0.2.2) publishes its classes under https://edint.es/def/aparcamiento#, which is the
     namespace used for edintClass below.
 matchTypes:
   skos:exactMatch: Same thing; interchangeable.

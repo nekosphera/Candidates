@@ -20,7 +20,7 @@ edintVersions:
     version: 0.1.1
   alignedWith:
     iri: https://edint.es/def/trafico
-    version: 0.1.1
+    version: 0.1.2
 matchTypes:
   skos:exactMatch: Same thing; interchangeable.
   skos:closeMatch: Same thing with a different structure; needs a transformation.
